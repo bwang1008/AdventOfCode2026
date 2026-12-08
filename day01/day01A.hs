@@ -12,7 +12,7 @@ myActualMain fileContentString =
     let words = reverse $ tail $ reverse wordsWithNewLine in
     let nums = convertStringListToIntList words in
     let top3 = top3Items nums in
-    (head top3) * (head $ tail top3) * (head $ tail $ tail top3)
+    multiplyFirst3Items top3
 
 
 countItemHelper :: [Int] -> Int -> Int
@@ -28,6 +28,18 @@ top3Items myList =
     let mySorted = reverse $ sortOn snd zipped in
     let (myA, myB) = unzip mySorted in
     take 3 myA
+
+multiplyFirst3ItemsHelper :: [Int] -> Int -> Int
+multiplyFirst3ItemsHelper [] index = 1
+multiplyFirst3ItemsHelper (x : xs) index =
+    if index == 3
+    then
+        1
+    else
+        (multiplyFirst3ItemsHelper xs (1 + index)) * x
+
+multiplyFirst3Items :: [Int] -> Int
+multiplyFirst3Items myList = multiplyFirst3ItemsHelper myList 0
 
 
 splitStrHelper :: String -> Char -> [String] -> String -> [String]
