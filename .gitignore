@@ -1,0 +1,32 @@
+# Haskell generated files
+*.hi
+*.o
+
+# Executables
+day01/day01A
+day01/day01B
+day02/day02A
+day02/day02B
+day03/day03A
+day03/day03B
+day04/day04A
+day04/day04B
+day05/day05A
+day05/day05B
+day06/day06A
+day06/day06B
+day07/day07A
+day07/day07B
+day08/day08A
+day08/day08B
+day09/day09A
+day09/day09B
+day10/day10A
+day10/day10B
+day11/day11A
+day11/day11B
+day12/day12A
+day12/day12B
+
+# Vim swap files
+*.swp
