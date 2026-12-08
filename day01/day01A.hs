@@ -1,5 +1,4 @@
 import Data.List
-import System.IO
 
 main = do
     fileContentString <- readFile "day01/input.txt"
