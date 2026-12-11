@@ -30,3 +30,6 @@ day12/day12B
 
 # Vim swap files
 *.swp
+
+# Python virtual environment
+.venv/
