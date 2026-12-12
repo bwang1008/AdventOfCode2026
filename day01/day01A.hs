@@ -7,7 +7,7 @@ main = do
 
 myActualMain :: String -> Int
 myActualMain fileContentString =
-    let wordsWithNewLine = splitStr fileContentString ',' in
+    let wordsWithNewLine = splitStr fileContentString '\n' in
     let words = reverse $ drop 1 $ reverse wordsWithNewLine in
     let nums = convertStringListToIntList words in
     let top3 = top3Items nums in
@@ -43,7 +43,7 @@ multiplyFirst3Items myList = multiplyFirst3ItemsHelper myList 0
 splitStrHelper :: String -> Char -> [String] -> String -> [String]
 splitStrHelper "" delimiter accumulator currentWord = currentWord:accumulator
 splitStrHelper (s: ss) delimiter accumulator currentWord =
-    if s == '\n'
+    if s == delimiter
     then
         splitStrHelper ss delimiter (currentWord:accumulator) ""
 
