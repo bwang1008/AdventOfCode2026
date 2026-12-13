@@ -66,7 +66,6 @@ treeLocationsRowHelper (s: s2) row col accumulator =
         False -> treeLocationsRowHelper s2 row (col + 1) accumulator
         True -> treeLocationsRowHelper s2 row (col + 1) (accumulator ++ [(row, col)])
 
-
 -- read file
 
 interpretFileContents :: String -> [String]
