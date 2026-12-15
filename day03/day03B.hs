@@ -4,7 +4,7 @@ main = do
     fileContentString <- readFile "day03/input.txt"
     print(myActualMain fileContentString)
 
--- myActualMain :: String -> Int
+myActualMain :: String -> Int
 myActualMain fileContentString =
     let lines = interpretFileContents fileContentString in
     let trees = treeLocations lines in
